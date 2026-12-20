@@ -8,8 +8,8 @@
 
 | 版本 | 文件 | 字体 | 大小 |
 | --- | --- | --- | --- |
-| 鸿蒙黑体主包（推荐） | `Peripeteia_简中汉化_v1.6.2.zip` | HarmonyOS Sans SC | 47.30 MB |
-| 像素版 | `Peripeteia_简中汉化_像素版_v1.6.2.zip` | 正格点黑 16 | 40.01 MB |
+| 鸿蒙黑体主包（推荐） | `Peripeteia_CHS_v1.6.2.zip` | HarmonyOS Sans SC | 47.30 MB |
+| 像素版（附加） | `Peripeteia_CHS_Pixel_v1.6.2.zip` | 正格点黑 16 | 40.01 MB |
 <img width="1600" height="1000" alt="version_compare" src="https://github.com/user-attachments/assets/7448e2b7-6561-4613-9910-6d945b0bbd3d" />
 
 校验值：
