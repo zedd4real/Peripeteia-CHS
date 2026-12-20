@@ -11,9 +11,9 @@
 | 版本 | 中文字体 | 压缩包 | 说明 |
 | --- | --- | --- | --- |
 | 鸿蒙黑体主包 | HarmonyOS Sans SC | `Peripeteia_简中汉化_v6.1.zip` | 清晰易读，默认推荐 |
-| 像素高清版 | 正格点黑 16（16×16 点阵黑体） | `Peripeteia_简中汉化_像素高清版_v6.1.zip` | 独立可选版本，保留像素风格 |
+| 像素版 | 正格点黑 16（16×16 点阵黑体） | `Peripeteia_简中汉化_像素版_v6.1.zip` | 独立可选版本，保留像素风格 |
 
-两个版本的译文内容一致。像素高清版把波兰地名 `Łódź` 改为通行译名“罗兹”，因为正格点黑 16 不含拉丁扩展字母 `ź`。
+两个版本的译文内容一致。像素版把波兰地名 `Łódź` 改为通行译名“罗兹”，因为正格点黑 16 不含拉丁扩展字母 `ź`。
 
 两个版本共用同一套安装清单。切换版本前，请先用当前版本的 `卸载汉化.bat` 卸载，再安装另一版本。
 
@@ -106,7 +106,7 @@ doorstop_config.ini
 - PSR、SSR 等政治专名缩写保留字母；Polish Solidarity Republic 全称译作“波兰团结共和国”。
 - CIA、NKVD、NATO、EU、USSR 等有通行中文名的机构采用通行译名。
 - 运行时拼出的个别组合字符串（例如“按 F 拾取：物品名”“已保存：地区名”）只保证组成部分已本地化。
-- 像素高清版的字形和字距与鸿蒙黑体不同；如果遇到个别换行或对齐差异，欢迎附截图反馈。
+- 像素版的字形和字距与鸿蒙黑体不同；如果遇到个别换行或对齐差异，欢迎附截图反馈。
 
 ## 第三方组件与许可
 
@@ -116,7 +116,7 @@ doorstop_config.ini
 | [xdelta3](https://github.com/jmacd/xdelta) | 3.3.0 | Apache-2.0，原文见 `tools/xdelta3_LICENSE.txt` |
 | .NET | 6.0.7 运行时 | MIT |
 | HarmonyOS Sans SC | 主包中文字体 | HarmonyOS Sans Fonts License Agreement，见主包 `字体许可/` |
-| [正格点黑 16](https://github.com/yzdnn/ZhengGeDianHei-16) | 像素高清版中文字体，基于 DotGothic16 | SIL OFL 1.1，见像素版 `字体许可/` |
+| [正格点黑 16](https://github.com/yzdnn/ZhengGeDianHei-16) | 像素版中文字体，基于 DotGothic16 | SIL OFL 1.1，见像素版 `字体许可/` |
 
 游戏本体、原文文本、图片和其他游戏资源版权归原权利方所有。本项目为非官方汉化，与 Ninth Exodus、BepInEx、字体作者和 xdelta3 项目均无隶属关系。
 
@@ -124,7 +124,7 @@ doorstop_config.ini
 
 欢迎在 Issues 中反馈问题。提交问题时请附上：
 
-- 游戏版本和使用的汉化版本（鸿蒙主包 / 像素高清版）；
+- 游戏版本和使用的汉化版本（鸿蒙主包 / 像素版）；
 - 问题截图；
 - 相关日志，例如 `BepInEx/LogOutput.log`；
 - 能够复现问题的操作步骤。
